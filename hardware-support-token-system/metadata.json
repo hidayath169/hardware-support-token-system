@@ -1,0 +1,8 @@
+{
+  "name": "Hardware Support Token System",
+  "description": "A web platform for users to report hardware problems, generate a token number, and track repair progress. Includes dashboards for users, technicians, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
